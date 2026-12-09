@@ -28,9 +28,27 @@ python student_result.py
 | `student_result.py` | The program |
 | `schema.sql` | Table creation and sample SQL queries |
 
+## API (api.py)
+
+A small REST API over the same SQLite database, Python standard library only
+(http.server + sqlite3):
+
+```bash
+python api.py    # http://127.0.0.1:8000/students
+```
+
+| Method | Path | Body | Returns |
+| --- | --- | --- | --- |
+| GET | /students | - | all students, highest percentage first |
+| GET | /students/<id> | - | one student, or 404 |
+| POST | /students | {"name": "Asha", "marks": [80, 85, 90, 75, 70]} | 201 with total, percentage, grade |
+| DELETE | /students/<id> | - | 204, or 404 |
+
+Validation: name is required, marks must be 5 integers between 0 and 100.
+Tests: `python -m unittest test_api -v`
+
 ## Limits
 
-- Command-line only.
 - One local SQLite database file; no login or roles.
 - Grade rules are fixed in code (90/75/60/40 cutoffs).
 
