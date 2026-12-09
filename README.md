@@ -36,6 +36,11 @@ python student_result.py
 
 ## Author
 
-Manideep Daram  
+Manideep Daram (B.Tech CSE 2024, Fresher)  
 Portfolio: https://0535manideep.github.io/manideepdaram/  
-GitHub: https://github.com/0535MANIDEEP
+GitHub: https://github.com/0535MANIDEEP  
+LinkedIn: https://www.linkedin.com/in/manideep-daram/
+
+## Related
+
+- Weather App (React): https://github.com/0535MANIDEEP/weather-app-react (live: https://0535manideep.github.io/weather-app-react/)
