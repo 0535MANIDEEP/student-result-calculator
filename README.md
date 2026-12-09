@@ -1,6 +1,6 @@
-# Student Result Calculator
+﻿# Student Result Calculator
 
-A simple college-level practice project using Python basics and SQL basics.
+A simple command-line practice project using Python and SQLite.
 
 ## What it does
 
@@ -15,39 +15,27 @@ A simple college-level practice project using Python basics and SQL basics.
 python student_result.py
 ```
 
-Example input:
-
-```text
-Student name: Asha
-Marks for subject 1 (0-100): 80
-Marks for subject 2 (0-100): 85
-Marks for subject 3 (0-100): 90
-Marks for subject 4 (0-100): 75
-Marks for subject 5 (0-100): 70
-Add another student? (y/n): n
-```
-
-Output:
-
-```text
-Asha: Total=400, Percentage=80.0%, Grade=B
-```
-
 ## Concepts used
 
-- Python: variables, list, `sum()`, functions, `if-elif-else`, `while` loop for marks validation, `input()` / `print()`
+- Python: variables, list, `sum()`, functions, `if-elif-else`, `while` loop for validation, `input()` / `print()`
 - SQL basics: `CREATE TABLE`, `INSERT`, `SELECT ... ORDER BY`
-- SQLite through Python's built-in `sqlite3` module (no database server needed)
+- SQLite through Python's built-in `sqlite3` module
 
 ## Files
 
 | File | Purpose |
 | --- | --- |
-| `student_result.py` | The whole program |
-| `schema.sql` | Basic SQL practice: table creation, sample rows, one SELECT query |
+| `student_result.py` | The program |
+| `schema.sql` | Table creation and sample SQL queries |
 
 ## Limits
 
-- Command-line only, no GUI or website.
-- One database file on the same computer; no login or roles.
+- Command-line only.
+- One local SQLite database file; no login or roles.
 - Grade rules are fixed in code (90/75/60/40 cutoffs).
+
+## Author
+
+Manideep Daram  
+Portfolio: https://0535manideep.github.io/manideepdaram/  
+GitHub: https://github.com/0535MANIDEEP
