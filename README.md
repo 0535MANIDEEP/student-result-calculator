@@ -1,6 +1,7 @@
 ﻿# Student Result Calculator
 
-A simple command-line practice project using Python and SQLite.
+A student result calculator in Python and SQLite: a command-line program
+and a REST API over the same database.
 
 ## What it does
 
@@ -45,7 +46,17 @@ python api.py    # http://127.0.0.1:8000/students
 | DELETE | /students/<id> | - | 204, or 404 |
 
 Validation: name is required, marks must be 5 integers between 0 and 100.
-Tests: `python -m unittest test_api -v`
+
+## Tests
+
+Six unittest cases against a real HTTP server and a temporary database:
+
+```bash
+python -m unittest test_api -v
+```
+
+Covers 201 with server-computed total/percentage/grade, 400 on bad input,
+204 then 404 on delete, and persistence across requests.
 
 ## Limits
 
@@ -58,7 +69,3 @@ Manideep Daram (B.Tech CSE 2024, Fresher)
 Portfolio: https://0535manideep.github.io/manideepdaram/  
 GitHub: https://github.com/0535MANIDEEP  
 LinkedIn: https://www.linkedin.com/in/manideep-daram/
-
-## Related
-
-- Weather App (React): https://github.com/0535MANIDEEP/weather-app-react (live: https://0535manideep.github.io/weather-app-react/)
